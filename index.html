@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Word Guessing Game</h1>
+
+        <p class="hint"><strong>Hint:</strong> <span id="hint"></span></p>
+
+        <div id="word-display" class="word-display"></div>
+
+        <input id="letter-input" type="text" maxlength="1" placeholder="Enter a letter" autofocus>
+
+        <button onclick="guessLetter()">Guess</button>
+
+        <p><strong>Wrong Letters:</strong> <span id="wrong-letters"></span></p>
+
+        <button class="reset-btn" onclick="startGame()">New Game</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
